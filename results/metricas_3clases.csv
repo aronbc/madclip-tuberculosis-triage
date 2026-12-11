@@ -1,0 +1,4 @@
+Experimento,Dataset,AUC_ROC,Sensibilidad,Especificidad,F1_Score,Umbral,pAUC,Hotspot_Acc,Dice,IoU
+Normal,TBX11K (n=800),0.982,0.9012,0.974,0.9321,0.3329,,,,
+Otra Enfermedad,TBX11K (n=800),0.9024,0.7087,0.948,0.7992,0.3329,,,,
+Tuberculosis,TBX11K (n=200),0.872,0.78,0.8262,0.4921,0.9417,0.7841,0.79,0.4602,0.3215

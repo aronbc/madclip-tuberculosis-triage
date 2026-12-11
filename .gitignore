@@ -1,0 +1,8 @@
+venv_madclip/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+wandb/
+checkpoints/etapa2_nontb_learnable.pth
+*.pt

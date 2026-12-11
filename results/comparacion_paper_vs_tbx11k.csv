@@ -1,0 +1,3 @@
+Enfoque,Dataset,Clases,AUC_ROC,pAUC_Localizacion,Identifica_Etiologia
+Paper Original MadCLIP (Baseline),Chest-AD / RSNA (entrenado in-domain),2 (Sano vs. Anomalía genérica),0.8815 (reportado paper),No disponible (sin BBox),No (mezcla neumonías y otras)
+Propuesta Jerárquica 2 Etapas (Nuestro),"TBX11K (1,800 test) + Zero-Shot RSNA","3 (Normal, Otra Enf. No-TB, TB)",Normal: 0.982 | Otra Enf.: 0.9024 | TB: 0.872,0.7841 (en TB),Sí (aísla TB; 70.70% esp. externa)

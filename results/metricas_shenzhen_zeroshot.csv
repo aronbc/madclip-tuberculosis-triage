@@ -1,0 +1,2 @@
+Experimento,Dataset,AUC_ROC,Sensibilidad,Especificidad,F1_Score,Umbral,Retencion_Clinica
+Tuberculosis (Zero-Shot),Shenzhen (n=662),0.8067,0.1131,0.9847,0.2005,0.9417,55.36% (186/336)
